@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+int countCharacters(const char* str) {
+int count = 0;
+while (str[count] != '\0') {
+ count++;
+  }
+return count;
+}
+
+int main() {
+    char userInput[100];
+
+    cout << "Enter a sentence: ";
+    cin.getline(userInput, 100);
+
+    int length = countCharacters(userInput);
+    cout << "The length of the sentence is " << length << endl;
+
+    return 0;
+}
